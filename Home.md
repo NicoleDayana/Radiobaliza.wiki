@@ -12,6 +12,10 @@ El proyecto de construcción de una radiobaliza para automóviles surge como una
 
 Para este proyecto se construye a partir de la placa de desarrollo basada en Linux, Milk V Duo 256MB SG2002 cuyas características son:
 
+<div align="center">
+<img width="300" height="372" alt="image" src="https://github.com/NicoleDayana/Radiobaliza/blob/main/sg2002.avif" />
+</div>
+
 ## 🧠 **Arquitectura de Vanguardia**
 
 - **Procesador**: CV1800B (Canaan)
